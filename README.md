@@ -2,7 +2,7 @@
 
 Data Scientist & AI Engineer. M.Sc. in Data Science (110/110 cum laude) and B.Sc. in Economics, University of Catania.
 
-📍 Relocating to Spain · 🇪🇺 EU citizen
+📍 Relocating to Spain · EU citizen
 
 ## Featured projects
 
