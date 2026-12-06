@@ -11,7 +11,8 @@ Data Scientist & AI Engineer. M.Sc. in Data Science (110/110 cum laude) and B.Sc
 - [**BioVid Speaker Identification**](https://github.com/Francesca-Calcagno/BayesianNN-for-user-identification): deep learning course project on multimodal speaker identification from voice and lip movements, with Bayesian uncertainty (PyTorch, MC Dropout, Streamlit)
 - [**SmartGarden**](https://github.com/Francesca-Calcagno/SmartGarden_IoT): ESP32 irrigation prototype with keypad and Blynk control, built for an IoT course (C++, PlatformIO)
 - [**Data Warehouse & BI Dashboard**](https://github.com/Francesca-Calcagno/data-warehouse-dashboard): database and big data analytics course project on ETL, star-schema design and an interactive dashboard for stock transactions (Python, pandas, Streamlit)
-
+- [**Online Retail Segmentation**](https://github.com/Francesca-Calcagno/Online-retail-segmentation-unsupervised): data analysis course project on segmenting e-commerce transactions with PCA and hierarchical, k-means, PAM and GMM clustering (R)
+- 
 ## Skills
 
 - **Data:** Python, SQL, R, pandas, BigQuery, Apache Spark
