@@ -8,8 +8,8 @@ Data Scientist & AI Engineer. M.Sc. in Data Science (110/110 cum laude) and B.Sc
 
 - [**CORAL**](https://github.com/Francesca-Calcagno/coral-clinical-assistant): thesis prototype for querying synthetic hospital data and drafting discharge letters (FastAPI, MCP, RAG, pytest)
 - [**TextBack**](https://github.com/Francesca-Calcagno/TextBack): deep learning exam project that optimizes text-to-image prompts (PyTorch, Stable Diffusion)
-- [**BioVid Speaker Identification**](https://github.com/Francesca-Calcagno/BayesianNN-for-user-identification): team project for a deep learning course on multimodal speaker identification from voice and lip movements, with Bayesian uncertainty (PyTorch, MC Dropout, Streamlit)
-- [**SmartGarden**](https://github.com/Francesca-Calcagno/SmartGarden_IoT): ESP32 irrigation prototype with keypad and Blynk control, built as a team project for an IoT course (C++, PlatformIO)
+- [**BioVid Speaker Identification**](https://github.com/Francesca-Calcagno/BayesianNN-for-user-identification): deep learning course project on multimodal speaker identification from voice and lip movements, with Bayesian uncertainty (PyTorch, MC Dropout, Streamlit)
+- [**SmartGarden**](https://github.com/Francesca-Calcagno/SmartGarden_IoT): ESP32 irrigation prototype with keypad and Blynk control, built for an IoT course (C++, PlatformIO)
 
 ## Skills
 
