@@ -4,6 +4,10 @@ Data Scientist & AI Engineer. M.Sc. in Data Science (110/110 cum laude) and B.Sc
 
 📍 Relocating to Spain · EU citizen
 
+## What drives me
+
+I like building AI that people can trust. With CORAL, the most interesting part was not making a language model write fluent text, but making it behave: validating requests before acting, asking for clarification instead of guessing, and showing where each statement comes from. My background in economics also helps me ask what a model is really for before building it.
+
 ## Featured projects
 
 - [**CORAL**](https://github.com/Francesca-Calcagno/coral-clinical-assistant): thesis prototype for querying synthetic hospital data and drafting discharge letters (FastAPI, MCP, RAG, pytest)
